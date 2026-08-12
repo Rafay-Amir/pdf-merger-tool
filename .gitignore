@@ -12,13 +12,6 @@ public/*.pdf
 *.pdf
 *.merged.pdf
 
-# Visual Studio files
-.vs/
-bin/
-obj/
-*.user
-*.suo
-
 # Environment files
 .env
 .env.local
@@ -27,6 +20,13 @@ obj/
 .DS_Store
 Thumbs.db
 *.log
+
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
 
 # Temporary files
 *.tmp
